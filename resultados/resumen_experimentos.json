@@ -1,0 +1,199 @@
+{
+  "parametros_modelo": {
+    "r1": 0.8,
+    "r2": 0.6,
+    "K1": 100.0,
+    "K2": 80.0,
+    "alpha": 0.015,
+    "beta": 0.012,
+    "h1": 0.01,
+    "h2": 0.01
+  },
+  "condicion_inicial": [
+    15.0,
+    10.0
+  ],
+  "T": 20.0,
+  "amplitudes": [
+    207.94637032100593,
+    180.45617000962645
+  ],
+  "configuracion_entrenamiento": {
+    "semilla": 42,
+    "m_col": 250,
+    "ocultas": [
+      64,
+      64,
+      64
+    ],
+    "lr": 0.001,
+    "epocas": 1200,
+    "lambda_0": 1.0,
+    "lambda_f": 0.01
+  },
+  "cantidad_datos": [
+    {
+      "N": 5,
+      "Modelo": "NN",
+      "eps_x_interp": 0.03428040127544727,
+      "eps_y_interp": 0.026665358007602367,
+      "eps_x_extrap": 0.09703240048120752,
+      "eps_y_extrap": 0.14494602986326363,
+      "tiempo_s": 5.523333100019954
+    },
+    {
+      "N": 5,
+      "Modelo": "PINN_global",
+      "eps_x_interp": 0.036312263636980924,
+      "eps_y_interp": 0.027612463321209216,
+      "eps_x_extrap": 0.04352053065265948,
+      "eps_y_extrap": 0.065455572246762,
+      "tiempo_s": 15.162643299961928
+    },
+    {
+      "N": 10,
+      "Modelo": "NN",
+      "eps_x_interp": 0.011514279883287402,
+      "eps_y_interp": 0.010831230930958585,
+      "eps_x_extrap": 0.030554180068021092,
+      "eps_y_extrap": 0.12720973653466458,
+      "tiempo_s": 4.264675999991596
+    },
+    {
+      "N": 10,
+      "Modelo": "PINN_global",
+      "eps_x_interp": 0.013280155759212646,
+      "eps_y_interp": 0.008459826702940066,
+      "eps_x_extrap": 0.02743008146093778,
+      "eps_y_extrap": 0.056568395509151145,
+      "tiempo_s": 12.343178599956445
+    },
+    {
+      "N": 20,
+      "Modelo": "NN",
+      "eps_x_interp": 0.010068360977984699,
+      "eps_y_interp": 0.010250083753681416,
+      "eps_x_extrap": 0.10497963877329405,
+      "eps_y_extrap": 0.12362577099133742,
+      "tiempo_s": 4.218005699978676
+    },
+    {
+      "N": 20,
+      "Modelo": "PINN_global",
+      "eps_x_interp": 0.007891186037767565,
+      "eps_y_interp": 0.006189146613909691,
+      "eps_x_extrap": 0.05042563025028159,
+      "eps_y_extrap": 0.06342500238446805,
+      "tiempo_s": 12.593714400019962
+    },
+    {
+      "N": 50,
+      "Modelo": "NN",
+      "eps_x_interp": 0.010542885957650792,
+      "eps_y_interp": 0.010337047708862911,
+      "eps_x_extrap": 0.0895108650494987,
+      "eps_y_extrap": 0.15815755574365883,
+      "tiempo_s": 6.6088820999721065
+    },
+    {
+      "N": 50,
+      "Modelo": "PINN_global",
+      "eps_x_interp": 0.00895270027418373,
+      "eps_y_interp": 0.0032995508057097893,
+      "eps_x_extrap": 0.04625059730438678,
+      "eps_y_extrap": 0.07633703626066247,
+      "tiempo_s": 17.74613630003296
+    }
+  ],
+  "colocacion_N20": [
+    {
+      "Modelo": "NN",
+      "eps_x_interp": 0.010068360977984699,
+      "eps_y_interp": 0.010250083753681416,
+      "eps_x_extrap": 0.10497963877329405,
+      "eps_y_extrap": 0.12362577099133742,
+      "tiempo_s": 4.218005699978676
+    },
+    {
+      "Modelo": "PINN_local_[0,T/2]",
+      "eps_x_interp": 0.00974403444836911,
+      "eps_y_interp": 0.01000806368081185,
+      "eps_x_extrap": 0.10145242977907068,
+      "eps_y_extrap": 0.12124270901693815,
+      "tiempo_s": 29.96308240003418
+    },
+    {
+      "Modelo": "PINN_global_[0,T]",
+      "eps_x_interp": 0.007891186037767565,
+      "eps_y_interp": 0.006189146613909691,
+      "eps_x_extrap": 0.05042563025028159,
+      "eps_y_extrap": 0.06342500238446805,
+      "tiempo_s": 12.593714400019962
+    }
+  ],
+  "horizontes_N20": [
+    {
+      "Modelo": "NN",
+      "Horizonte": "T/8",
+      "H_valor": 2.5,
+      "eps_x": 0.04033446650648478,
+      "eps_y": 0.04266001355458517
+    },
+    {
+      "Modelo": "NN",
+      "Horizonte": "T/4",
+      "H_valor": 5.0,
+      "eps_x": 0.06410943270477308,
+      "eps_y": 0.07075373437973417
+    },
+    {
+      "Modelo": "NN",
+      "Horizonte": "T/2",
+      "H_valor": 10.0,
+      "eps_x": 0.10497963877329405,
+      "eps_y": 0.12362577099133742
+    },
+    {
+      "Modelo": "PINN_local_[0,T/2]",
+      "Horizonte": "T/8",
+      "H_valor": 2.5,
+      "eps_x": 0.03872588143192548,
+      "eps_y": 0.04147905020168842
+    },
+    {
+      "Modelo": "PINN_local_[0,T/2]",
+      "Horizonte": "T/4",
+      "H_valor": 5.0,
+      "eps_x": 0.06173060961284057,
+      "eps_y": 0.06904491095804244
+    },
+    {
+      "Modelo": "PINN_local_[0,T/2]",
+      "Horizonte": "T/2",
+      "H_valor": 10.0,
+      "eps_x": 0.10145242977907068,
+      "eps_y": 0.12124270901693815
+    },
+    {
+      "Modelo": "PINN_global_[0,T]",
+      "Horizonte": "T/8",
+      "H_valor": 2.5,
+      "eps_x": 0.012873364895149056,
+      "eps_y": 0.014511816715150191
+    },
+    {
+      "Modelo": "PINN_global_[0,T]",
+      "Horizonte": "T/4",
+      "H_valor": 5.0,
+      "eps_x": 0.026728543008400052,
+      "eps_y": 0.0307486022248329
+    },
+    {
+      "Modelo": "PINN_global_[0,T]",
+      "Horizonte": "T/2",
+      "H_valor": 10.0,
+      "eps_x": 0.05042563025028159,
+      "eps_y": 0.06342500238446805
+    }
+  ]
+}
