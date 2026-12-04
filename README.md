@@ -96,7 +96,6 @@ Las métricas y figuras incluidas son los artefactos que actualmente están en e
 
 ## Integrantes, video y repositorio
 
-- **Integrantes:** [Agregar nombres de integrantes]
-- **Video de sustentación:** [Agregar enlace cuando esté disponible]
-- **Repositorio remoto:** [Agregar enlace cuando esté disponible]
+- **Integrantes:** [Nathaly Cisneros, Geraldine Vargas]
+- **Video de sustentación:** []
 
